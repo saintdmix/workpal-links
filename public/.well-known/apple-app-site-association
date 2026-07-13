@@ -1,0 +1,9 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [{
+      "appID": "SSGA8P5F46.com.workpal.ng",
+      "paths": ["/post/*", "/profile/*"]
+    }]
+  }
+}

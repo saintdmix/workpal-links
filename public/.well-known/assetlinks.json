@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.workpal.ng",
+    "sha256_cert_fingerprints": ["56:EC:AD:34:B8:2C:56:44:02:94:07:CF:EE:F0:D2:84:17:2E:06:0D:3E:72:6D:76:3A:E6:15:32:13:CD:1F:BF"]
+  }
+}]
